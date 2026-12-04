@@ -1,0 +1,183 @@
+{
+  "study": "Unchanged verified experience: fresh-layout efficiency confirmation",
+  "seeds": {
+    "pilot": [
+      9100,
+      9101
+    ],
+    "learning": [
+      1000,
+      1001
+    ],
+    "evaluation": [
+      8400,
+      8401,
+      8402,
+      8403,
+      8404,
+      8405,
+      8406,
+      8407,
+      8408,
+      8409
+    ]
+  },
+  "task_families": [
+    {
+      "id": "named_pick_place",
+      "objects": [
+        "blue block",
+        "red block",
+        "yellow bowl",
+        "green bowl"
+      ],
+      "target_rule": {
+        "blue block": "yellow bowl"
+      },
+      "instructions": [
+        "Put the blue block in the yellow bowl.",
+        "Move the blue cube into the yellow container."
+      ]
+    },
+    {
+      "id": "nearest_bowl",
+      "objects": [
+        "blue block",
+        "yellow bowl",
+        "green bowl"
+      ],
+      "target_rule": "blue block -> bowl with minimum initial XY center distance",
+      "instructions": [
+        "Put the blue block in its closest bowl.",
+        "Move the blue cube into whichever bowl is nearest to it."
+      ]
+    },
+    {
+      "id": "match_colors",
+      "objects": [
+        "blue block",
+        "red block",
+        "blue bowl",
+        "red bowl"
+      ],
+      "target_rule": {
+        "blue block": "blue bowl",
+        "red block": "red bowl"
+      },
+      "instructions": [
+        "Put the blue block in the blue bowl and the red block in the red bowl.",
+        "Sort each block into the bowl of the same color."
+      ]
+    },
+    {
+      "id": "match_three",
+      "objects": [
+        "blue block",
+        "red block",
+        "green block",
+        "blue bowl",
+        "red bowl",
+        "green bowl"
+      ],
+      "target_rule": {
+        "blue block": "blue bowl",
+        "red block": "red bowl",
+        "green block": "green bowl"
+      },
+      "instructions": [
+        "Put each of the blue, red, and green blocks into the bowl of the same color."
+      ]
+    },
+    {
+      "id": "novel_color_pair",
+      "objects": [
+        "orange block",
+        "purple block",
+        "orange bowl",
+        "purple bowl"
+      ],
+      "target_rule": {
+        "orange block": "orange bowl",
+        "purple block": "purple bowl"
+      },
+      "instructions": [
+        "Put the orange block in the orange bowl and the purple block in the purple bowl."
+      ]
+    },
+    {
+      "id": "cross_assignment",
+      "objects": [
+        "blue block",
+        "red block",
+        "blue bowl",
+        "red bowl"
+      ],
+      "target_rule": {
+        "blue block": "red bowl",
+        "red block": "blue bowl"
+      },
+      "instructions": [
+        "Put the blue block in the red bowl and the red block in the blue bowl."
+      ]
+    }
+  ],
+  "learning_scenarios": [
+    "first_tool_noop",
+    "place_displaced",
+    "first_two_noop"
+  ],
+  "evaluation_scenarios": [
+    "natural",
+    "first_tool_noop",
+    "place_displaced",
+    "first_two_noop"
+  ],
+  "conditions": [
+    "feedback",
+    "memory_large"
+  ],
+  "budgets": {
+    "harness": {
+      "max_rounds": 3,
+      "max_tool_calls": 9,
+      "max_seconds": 600
+    },
+    "max_model_calls": 16,
+    "max_tokens_per_call": 512
+  },
+  "small_demonstrations": 6,
+  "large_demonstrations": 24,
+  "sampling_seed": 47113,
+  "claims": {
+    "ground_truth_observation": true,
+    "synthetic_stress_separate_from_natural": true,
+    "weight_training": false,
+    "full_aspire_replication": false
+  },
+  "primary_comparison": "Unchanged integrated experience versus unchanged strong feedback on the one frozen holdout slice",
+  "secondary": "Natural retention, repeated already-completed actions, fallback use, model token cost",
+  "evaluation_policy": "Freeze code and libraries before evaluation; no tuning from held-out outcomes; no persistent test memory updates",
+  "development_scenarios": [
+    "natural",
+    "first_tool_noop",
+    "place_displaced",
+    "first_two_noop"
+  ],
+  "arm_definitions": {
+    "feedback": "Explicit-action feedback-v2, physical duplicate suppression, no experience library",
+    "memory_large": "Same feedback-v2 plus frozen24-trace recovery library; at most one cached attempt per intent, then model fallback if still unmet"
+  },
+  "evidence_plan": {
+    "formal_cases": 480,
+    "task_layouts": 60,
+    "natural_cases": 120,
+    "stress_cases": 360,
+    "primary": "Paired model-call reduction for memory_large versus strong feedback under all three declared stress types, with input tokens, success counts and paired scene intervals reported jointly.",
+    "success_claim": "No automatic success-improvement or population noninferiority claim. Report every success/failure and confidence interval even if the cost result is positive.",
+    "selection": "All6fixedtaskfamilies,10unusedseeds,4declaredscenarios,2unchangedarms. No outcome-driven subset, new tuning, controller change, model retraining or memory mutation.",
+    "statistics": "10000pairedbootstrapreplicates,seed20261204;resamplelayoutswithinfixedtasks,group3stressscenariosbylayout;also report sensitivity resampling shared seed IDs across all tasks.60task/layouts,not480independent scenes.",
+    "execution": "4independentcaseprocesses on one12CPUallocation; deterministic rotation of arm order. Original asynchronous reference unchanged, so subsequent physics need not be bit-identical.",
+    "scope": "Known6task/color-binding families on new layouts, one existing fixed retry program with4signatures from24learningtraces. No new skill/vision/generalplanning claim."
+  },
+  "version": "agentic-efficiency-confirmation-v1"
+}

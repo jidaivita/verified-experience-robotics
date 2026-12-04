@@ -1,0 +1,78 @@
+{
+  "downloaded_at": "2026-12-03T02:05:37.247079+00:00",
+  "assets": [
+    {
+      "name": "ur5e",
+      "url": "https://drive.google.com/uc?export=download&id=1Cc_fDSBL6QiDvNT4dpfAEbhbALSVoWcc",
+      "bytes": 2942721,
+      "uncompressed_bytes": 9721789,
+      "sha256": "fb35b7a6c2486612dd6b7a776d971593e86a98674ee2f786849489adfa77684d",
+      "zip_members": [
+        "ur5e/",
+        "ur5e/collision/",
+        "ur5e/collision/base.stl",
+        "ur5e/collision/forearm.stl",
+        "ur5e/collision/shoulder.stl",
+        "ur5e/collision/upperarm.stl",
+        "ur5e/collision/wrist1.stl",
+        "ur5e/collision/wrist2.stl",
+        "ur5e/collision/wrist3.stl",
+        "ur5e/ur5e.urdf",
+        "ur5e/visual/",
+        "ur5e/visual/base.dae",
+        "ur5e/visual/forearm.dae",
+        "ur5e/visual/shoulder.dae",
+        "ur5e/visual/upperarm.dae",
+        "ur5e/visual/wrist1.dae",
+        "ur5e/visual/wrist2.dae",
+        "ur5e/visual/wrist3.dae"
+      ]
+    },
+    {
+      "name": "robotiq_2f_85",
+      "url": "https://drive.google.com/uc?export=download&id=1yOMEm-Zp_DL3nItG9RozPeJAmeOldekX",
+      "bytes": 2330015,
+      "uncompressed_bytes": 6646482,
+      "sha256": "48feb2e373967bc00320774e36983e512b49f1d30ad6d2b880f00be7bddfe44f",
+      "zip_members": [
+        "robotiq_2f_85/",
+        "robotiq_2f_85/README.md",
+        "robotiq_2f_85/robotiq-2f-base.mtl",
+        "robotiq_2f_85/robotiq-2f-base.obj",
+        "robotiq_2f_85/robotiq-2f-base.stl",
+        "robotiq_2f_85/robotiq-2f-coupler.mtl",
+        "robotiq_2f_85/robotiq-2f-coupler.obj",
+        "robotiq_2f_85/robotiq-2f-coupler.stl",
+        "robotiq_2f_85/robotiq-2f-driver.mtl",
+        "robotiq_2f_85/robotiq-2f-driver.obj",
+        "robotiq_2f_85/robotiq-2f-driver.stl",
+        "robotiq_2f_85/robotiq-2f-follower.mtl",
+        "robotiq_2f_85/robotiq-2f-follower.obj",
+        "robotiq_2f_85/robotiq-2f-follower.stl",
+        "robotiq_2f_85/robotiq-2f-pad.stl",
+        "robotiq_2f_85/robotiq-2f-spring_link.mtl",
+        "robotiq_2f_85/robotiq-2f-spring_link.obj",
+        "robotiq_2f_85/robotiq-2f-spring_link.stl",
+        "robotiq_2f_85/robotiq_2f_85.urdf",
+        "robotiq_2f_85/textures/",
+        "robotiq_2f_85/textures/gripper-2f_BaseColor.jpg",
+        "robotiq_2f_85/textures/gripper-2f_Metallic.jpg",
+        "robotiq_2f_85/textures/gripper-2f_Normal.jpg",
+        "robotiq_2f_85/textures/gripper-2f_Roughness.jpg"
+      ]
+    },
+    {
+      "name": "bowl",
+      "url": "https://drive.google.com/uc?export=download&id=1GsqNLhEl9dd4Mc3BM0dX3MibOI1FVWNM",
+      "bytes": 181150,
+      "uncompressed_bytes": 752563,
+      "sha256": "497f5ed586df0686aad4a993365085d4d14443566babb5475e722b040bd3ea7d",
+      "zip_members": [
+        "bowl/",
+        "bowl/bowl.urdf",
+        "bowl/cup.obj",
+        "bowl/textured-0008192.obj"
+      ]
+    }
+  ]
+}

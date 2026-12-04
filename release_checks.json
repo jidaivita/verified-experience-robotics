@@ -1,0 +1,61 @@
+{
+  "checked_utc": "2026-12-04T05:29:45.471835+00:00",
+  "source_files_parsed": 17,
+  "private_path_and_token_scan": "passed",
+  "local_document_links": "passed",
+  "result_recomputation": {
+    "total_episodes": 480,
+    "groups": {
+      "first_tool_noop / feedback": {
+        "episodes": 60,
+        "successes": 60,
+        "model_calls": 153,
+        "input_tokens": 489204
+      },
+      "first_tool_noop / memory_large": {
+        "episodes": 60,
+        "successes": 60,
+        "model_calls": 90,
+        "input_tokens": 225990
+      },
+      "first_two_noop / feedback": {
+        "episodes": 60,
+        "successes": 57,
+        "model_calls": 176,
+        "input_tokens": 579285
+      },
+      "first_two_noop / memory_large": {
+        "episodes": 60,
+        "successes": 59,
+        "model_calls": 113,
+        "input_tokens": 312872
+      },
+      "natural / feedback": {
+        "episodes": 60,
+        "successes": 60,
+        "model_calls": 90,
+        "input_tokens": 225990
+      },
+      "natural / memory_large": {
+        "episodes": 60,
+        "successes": 60,
+        "model_calls": 90,
+        "input_tokens": 225990
+      },
+      "place_displaced / feedback": {
+        "episodes": 60,
+        "successes": 57,
+        "model_calls": 160,
+        "input_tokens": 521074
+      },
+      "place_displaced / memory_large": {
+        "episodes": 60,
+        "successes": 59,
+        "model_calls": 93,
+        "input_tokens": 239863
+      }
+    }
+  },
+  "full_gpu_rerun_after_packaging": false,
+  "core_unit_tests_passed": 16
+}

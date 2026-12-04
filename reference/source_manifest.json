@@ -1,0 +1,90 @@
+{
+  "revision": "71896d4b6816983672aa6999e2dc92a3cfe904e4",
+  "url": "https://raw.githubusercontent.com/google-research/google-research/71896d4b6816983672aa6999e2dc92a3cfe904e4/code_as_policies/Interactive_Demo.ipynb",
+  "sha256": "2306281e405b0642400c039dde01684fd200188821eb8cbf243d00b140d2eb72",
+  "bytes": 76446,
+  "extracted_cells": [
+    {
+      "index": 7,
+      "sha256": "3190c420b2e9ebaf84e6d57f250bcb13e208165395c8812a2ba6db5f1604b349",
+      "unchanged": true
+    },
+    {
+      "index": 8,
+      "sha256": "86d5c8ca8d7cdda66e1b4ead74a5b3f7049eac53270b8798d8ebbc37dcd15948",
+      "unchanged": true
+    },
+    {
+      "index": 9,
+      "sha256": "e886e720342e2ea40fc52593a9b6efc593eb1a6ded5a9e67f4290819d4e792b5",
+      "unchanged": true
+    },
+    {
+      "index": 12,
+      "sha256": "377a5deb351b4643bed8c76e1db5795ef031d7f8bebc8466e2e4ee1750b07c83",
+      "unchanged": true
+    }
+  ],
+  "module_sha256": "d9e141e4552568b7b589f5a2cc502ffbcba881e47e4be596e5891bab4577644c",
+  "adaptations": [
+    "Imports separated from Colab setup; only environment and skill wrapper extracted.",
+    "Coordinate dictionary copied from official cell 21.",
+    "Runner sets module-level env as expected by original get_camera_image method.",
+    "Offline smoke only: direct call to author put_first_on_second; excluded from Agent scores.",
+    "Independent terminal-state diagnostic and video saving in separate runner."
+  ],
+  "lmp_extracted_cells": [
+    {
+      "index": 5,
+      "sha256": "b4f1d62b8f9b2b862facf77ac662a0b0e5f42c06863bb44f26c3485b01f94225",
+      "unchanged": true
+    },
+    {
+      "index": 14,
+      "sha256": "d878f9eca4d1b8a4f48677176175e31ca2bc52a2927da2724c0f7800b4def9da",
+      "unchanged": true
+    },
+    {
+      "index": 15,
+      "sha256": "5a6b8a8b22ea787064adef2ab592967c239aa3c14ff0225346bf63418b8a188b",
+      "unchanged": true
+    },
+    {
+      "index": 16,
+      "sha256": "5f3863d2fb577a82f0894aaadb578d264c74f6bf6b9979b1f8fe0e4af51191a2",
+      "unchanged": true
+    },
+    {
+      "index": 17,
+      "sha256": "5788d5cb7723b7183399bb5a06b39a913ba64c70d72de187bf7710502fefcc56",
+      "unchanged": true
+    },
+    {
+      "index": 18,
+      "sha256": "be155cfd34a3a0a15730d9031fe7dba5882dabe2a5b9b9b4c47b684901b0ae37",
+      "unchanged": true
+    },
+    {
+      "index": 19,
+      "sha256": "b859fbe0011fc30b74f5382b14dd950494fed091eeb7989a8a2b47feb75b9275",
+      "unchanged": true
+    },
+    {
+      "index": 21,
+      "sha256": "de46a64d6888bdc12b07b809a4d8370bf4e439ad7fa0a3c82f8619084980efe4",
+      "unchanged": true
+    },
+    {
+      "index": 23,
+      "sha256": "9adfce13f3afa9b2d4ddbd11ee027aa6a980ee72fccf183210a114ff6eaf664d",
+      "unchanged": true
+    }
+  ],
+  "lmp_module_sha256": "b9a8d0931239e4686d0438b801befdba001d2a870836046daf8ac8ce9afc1176",
+  "runner_adaptations": [
+    "Official LMP cells and prompts unchanged; chat-completion interface adapter uses existing self-hosted Qwen.",
+    "Skill wrapper subclass logs calls, then invokes unchanged author method.",
+    "One fresh Python process per case; shared saved Bullet initial state for each instruction pair.",
+    "Independent five-sample physical goal scoring; preserve all attempted cases."
+  ]
+}

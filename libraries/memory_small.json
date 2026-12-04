@@ -1,0 +1,75 @@
+{
+  "schema": "verified-retry-v1",
+  "compiler_sha256": "4e64aae92899f17d586cf41337b2f608dc9c0c099629420c45cedeb42473c960",
+  "demonstration_count": 6,
+  "sources": [
+    {
+      "case": "named_pick_place_seed1001_place_displaced_feedback",
+      "sha256": "f62fabf217a28040a2aa4a247433c064b274d28ed3367700b5784ee6c0149ed2",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_three_seed1001_place_displaced_feedback",
+      "sha256": "d904b649d4c5708357a87e9f4fdbfb453e21e91653b267841373585978a72313",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "named_pick_place_seed1001_first_tool_noop_feedback",
+      "sha256": "3b07986c1d52e751b86b36f603825bec29353b93306f1324ce185de1a4105692",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "nearest_bowl_seed1001_place_displaced_feedback",
+      "sha256": "9ce512d11c15821c3f9ccdec52b1d88b8acc582ca9d8a0092e166d49fbc4f974",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "named_pick_place_seed1000_first_tool_noop_feedback",
+      "sha256": "6ddeea1a2e9f7b00a31a5db6fec126cd508358183d117fef2cef1c331733a0b6",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "named_pick_place_seed1000_first_two_noop_feedback",
+      "sha256": "93d53613c976ff56d9c811a77c2eb2fab5d1e88aa12afa52ace91fdb09db975f",
+      "status": "completed",
+      "success": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "retry-586da7e6d3",
+      "signature": "displaced|partial=0",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "named_pick_place_seed1001_place_displaced_feedback:round1"
+      ]
+    },
+    {
+      "id": "retry-e6c5d54185",
+      "signature": "displaced|partial=1",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "match_three_seed1001_place_displaced_feedback:round1"
+      ]
+    },
+    {
+      "id": "retry-dfe19e840b",
+      "signature": "stationary|partial=0",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "named_pick_place_seed1000_first_tool_noop_feedback:round1",
+        "named_pick_place_seed1000_first_two_noop_feedback:round2",
+        "named_pick_place_seed1001_first_tool_noop_feedback:round1"
+      ]
+    }
+  ],
+  "scene_coordinates_stored": false,
+  "task_grader_targets_used": false,
+  "parameters_trained": false,
+  "test_time_mutation": false
+}

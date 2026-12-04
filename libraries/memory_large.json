@@ -1,0 +1,203 @@
+{
+  "schema": "verified-retry-v1",
+  "compiler_sha256": "4e64aae92899f17d586cf41337b2f608dc9c0c099629420c45cedeb42473c960",
+  "demonstration_count": 24,
+  "sources": [
+    {
+      "case": "named_pick_place_seed1001_place_displaced_feedback",
+      "sha256": "f62fabf217a28040a2aa4a247433c064b274d28ed3367700b5784ee6c0149ed2",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_three_seed1001_place_displaced_feedback",
+      "sha256": "d904b649d4c5708357a87e9f4fdbfb453e21e91653b267841373585978a72313",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "named_pick_place_seed1001_first_tool_noop_feedback",
+      "sha256": "3b07986c1d52e751b86b36f603825bec29353b93306f1324ce185de1a4105692",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "nearest_bowl_seed1001_place_displaced_feedback",
+      "sha256": "9ce512d11c15821c3f9ccdec52b1d88b8acc582ca9d8a0092e166d49fbc4f974",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "named_pick_place_seed1000_first_tool_noop_feedback",
+      "sha256": "6ddeea1a2e9f7b00a31a5db6fec126cd508358183d117fef2cef1c331733a0b6",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "named_pick_place_seed1000_first_two_noop_feedback",
+      "sha256": "93d53613c976ff56d9c811a77c2eb2fab5d1e88aa12afa52ace91fdb09db975f",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_colors_seed1000_first_tool_noop_feedback",
+      "sha256": "b5ec7ab80e03cfd6d44f03144f02657e6a06ab4904d84cce1ee0dc4be86d7a17",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "nearest_bowl_seed1000_first_tool_noop_feedback",
+      "sha256": "9f4ea07a77f42a827e38c2cbc26cced72b950ddab36084924b148c9f7d20ddbe",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "nearest_bowl_seed1000_place_displaced_feedback",
+      "sha256": "d9c63cab7e1615de056e7f9f3c489b12a3ba39eb062e2fa08a9759f3f43e1487",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "nearest_bowl_seed1001_first_two_noop_feedback",
+      "sha256": "54365f25774acbec665eea5264aaef620c7127f25222c2ee71711a1df4779c8a",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "nearest_bowl_seed1001_first_tool_noop_feedback",
+      "sha256": "39c876ce0b42070656a45ea06a421cc448da2abf103b15c742d367921bdca3e5",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "named_pick_place_seed1001_first_two_noop_feedback",
+      "sha256": "9103b5449a7362d60876fd9bea5a8cebd465820c68a37b0e82f20beb9a6d6785",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_three_seed1001_first_two_noop_feedback",
+      "sha256": "fbc7cce461554f236493c8558dc7d9770b3309878ee2c2f3fa148d999aba507d",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "match_three_seed1001_first_tool_noop_feedback",
+      "sha256": "6b03d03d6248cc10e0b3557919f1f8e7200c26e2d336bcedb1de6148315ddf76",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_colors_seed1001_first_tool_noop_feedback",
+      "sha256": "e5fc520ab25ebdfd324300127d84c00fdaf420794493d8bdf42b9baa3dc6f402",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_three_seed1000_place_displaced_feedback",
+      "sha256": "f91e3424cd16a0185ce303e8cfae772f59c955e050ba5a3a2255cecb1b9d7fbc",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_colors_seed1000_place_displaced_feedback",
+      "sha256": "6143f8574c34f56a47a92101296d872fdcb1e1b90117b935959b6bfd0c4c1777",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_colors_seed1000_first_two_noop_feedback",
+      "sha256": "7cfa73611a92dd55d144a18f242ff76c970b9598cca8bee04f651d236f964bc3",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "nearest_bowl_seed1000_first_two_noop_feedback",
+      "sha256": "3ec36f8572a175d82c009b7f9bcced501aa598b2ebd988351cd901cd118b211a",
+      "status": "completed",
+      "success": false
+    },
+    {
+      "case": "match_colors_seed1001_place_displaced_feedback",
+      "sha256": "3f79f776ac31e5dbb3afd7135f558aa424dd5041a3114b6edb3661d3844ddfad",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_three_seed1000_first_two_noop_feedback",
+      "sha256": "f9e641a399568e45bd8aadd3453d7790738a65d96e6815f13c93e52c176ed3d6",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_colors_seed1001_first_two_noop_feedback",
+      "sha256": "5028e10ceff266e45e600cc2c4e0e34cbef6d3e3c5e74340919b1f452e258d4b",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "named_pick_place_seed1000_place_displaced_feedback",
+      "sha256": "8bae0a476428e653255322b18de724abb905a693387ca5c68fe39a5aba8a6951",
+      "status": "completed",
+      "success": true
+    },
+    {
+      "case": "match_three_seed1000_first_tool_noop_feedback",
+      "sha256": "4d97c207f03c738a7661144eb76b7a6c144d1dabacc8c224637f8c748cd91506",
+      "status": "completed",
+      "success": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "retry-586da7e6d3",
+      "signature": "displaced|partial=0",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "named_pick_place_seed1000_place_displaced_feedback:round1",
+        "named_pick_place_seed1001_place_displaced_feedback:round1"
+      ]
+    },
+    {
+      "id": "retry-e6c5d54185",
+      "signature": "displaced|partial=1",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "match_colors_seed1000_place_displaced_feedback:round1",
+        "match_colors_seed1001_place_displaced_feedback:round1",
+        "match_three_seed1000_place_displaced_feedback:round1",
+        "match_three_seed1001_place_displaced_feedback:round1"
+      ]
+    },
+    {
+      "id": "retry-dfe19e840b",
+      "signature": "stationary|partial=0",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "match_colors_seed1000_first_two_noop_feedback:round1",
+        "match_colors_seed1001_first_two_noop_feedback:round1",
+        "named_pick_place_seed1000_first_tool_noop_feedback:round1",
+        "named_pick_place_seed1000_first_two_noop_feedback:round2",
+        "named_pick_place_seed1001_first_tool_noop_feedback:round1",
+        "named_pick_place_seed1001_first_two_noop_feedback:round2",
+        "nearest_bowl_seed1000_first_tool_noop_feedback:round2"
+      ]
+    },
+    {
+      "id": "retry-0edb24f514",
+      "signature": "stationary|partial=1",
+      "program": "retry_unmet_placement_intents",
+      "evidence": [
+        "match_colors_seed1000_first_tool_noop_feedback:round1",
+        "match_colors_seed1001_first_tool_noop_feedback:round1",
+        "match_three_seed1000_first_tool_noop_feedback:round1",
+        "match_three_seed1000_first_two_noop_feedback:round1",
+        "match_three_seed1001_first_tool_noop_feedback:round1"
+      ]
+    }
+  ],
+  "scene_coordinates_stored": false,
+  "task_grader_targets_used": false,
+  "parameters_trained": false,
+  "test_time_mutation": false
+}
